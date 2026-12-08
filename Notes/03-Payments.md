@@ -118,7 +118,7 @@
   <img src="https://github.com/thespcrewroy/BUSN3700-PrinciplesOfFintech/blob/main/Notes/assets/5-10.jpg"/>
 </p>
 
-> Payments Done Perfectly!: a taxi vs Uber. A taxi is specific to one city with few, city dependent buyers and providers. It only covers sourcing and buying, with payment handled separately, and it needs many apps or systems per city, so it's a point solution. Uber is global with many buyers and providers. You source, buy, and pay on one platform in one app, so it's one platform with multiple use cases.
+> Payments Done Perfectly!: a taxi vs Uber. A taxi is specific to one city with few, city dependent buyers and providers. It only covers sourcing and buying, with payment handled separately, and it needs many apps or systems per city, so it's a point solution. Uber is global with many buyers and providers. You source, buy, and pay on one platform in one app. One platform with multiple cases.
 
 ## Payment Timing
 
