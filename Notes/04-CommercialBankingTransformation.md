@@ -448,7 +448,7 @@
   <img src="https://github.com/thespcrewroy/BUSN3700-PrinciplesOfFintech/blob/main/Notes/assets/7-32.jpg"/>
 </p>
 
-> The transformation of the commercial bank: the shift is from a closed, batch-based vault to an open, real-time, programmable platform.
+> The transformation of the commercial bank: the shift is from a closed, batch-based vault to an open, real-time, programmable.
 >
 > | | Legacy Bank | Programmable Bank |
 > | --- | --- | --- |
