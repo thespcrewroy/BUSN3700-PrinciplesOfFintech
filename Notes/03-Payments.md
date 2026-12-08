@@ -146,9 +146,9 @@
 >
 > | | Check | ACH | Real Time Payments | Wire | Card |
 > | --- | --- | --- | --- | --- | --- |
-> | Example | Paying for a product or service | Direct deposit for employees | Peer to peer (Venmo, Zelle) | "Big money" (a house or company) | Goods or services, with or without a physical card |
+> | Example | Product or service | Direct deposit for employees | Peer to peer (Venmo, Zelle) | "Big money" spending | Goods or services |
 > | Timeliness | 2 to 10 days | 1 to 10 days | Real time | Instant | 15 to 45 days |
-> | Cost | Low | Very low | Very low | ~$15 to $50 | Free for consumers (with benefits and interest charges), ~2% to 3% for businesses |
+> | Cost | Low | Very low | Very low | ~$15 to $50 | Free for consumers, ~2% to 3% for businesses |
 > | Security | Low | Medium to high | High | High | Medium |
 >
 > This table says ACH takes 1 to 10 days and wires cost $15 to $50, while the ACH vs Wire slide says 1 to 3 days and $10 to $30.
