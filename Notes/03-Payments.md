@@ -207,7 +207,7 @@
   <img src="https://github.com/thespcrewroy/BUSN3700-PrinciplesOfFintech/blob/main/Notes/assets/5-18.jpg"/>
 </p>
 
-> Businesses are slowly going Cashless (Gartner 2024 Digital Payments & FedNow Survey, 500 SMB leaders): 30% are already cashless, 47% plan to go cashless in the next 1 to 3 years, and 24% have no plans. That's about three out of four that are cashless or headed there.
+> Businesses are slowly going Cashless (Gartner 2024 Digital Payments & FedNow Survey, 500 SMB leaders): 30% are already cashless, 47% plan to go cashless in the next 1 to 3 years, and 24% have no plans. Three out of four that are cashless or headed there.
 
 <br>
 
@@ -215,36 +215,4 @@
   <img src="https://github.com/thespcrewroy/BUSN3700-PrinciplesOfFintech/blob/main/Notes/assets/5-19.jpg"/>
 </p>
 
-> Why are Payments a big deal!: the same survey asked what payment delays caused in the past 12 months. The top answers were cash flow shortages (42%) and late payment fees (34%), followed by credit score damage (31%), paying employees late (27%), strained business relationships (24%), legal implications (20%), and increased customer dissatisfaction (18%). Only 28% hadn't run into any issues.
-
-## Guest Speaker: Joe Radest
-
-<p align="left">
-  <img src="https://github.com/thespcrewroy/BUSN3700-PrinciplesOfFintech/blob/main/Notes/assets/4-8.jpg"/>
-</p>
-
-> At one point these were startups: Joe Radest worked in payments before "fintech" was a word, starting with a 2 week tryout at First Data (FDC). He then spent his corporate career at First Data, TSYS, and JPMorgan Chase before going out on his own at 43. The logos are startups from his story: Radest Ventures, 1STEP Technologies, Omni Technologies, and Payix.
-
-<br>
-
-<p align="left">
-  <img src="https://github.com/thespcrewroy/BUSN3700-PrinciplesOfFintech/blob/main/Notes/assets/4-9.jpg"/>
-</p>
-
-> A simple drawing becomes a company: the framed sketch is labeled "The Beginning, 'Payix', January 17, 2016." Payix started as a drawing of boxes and arrows.
-
-<br>
-
-<p align="left">
-  <img src="https://github.com/thespcrewroy/BUSN3700-PrinciplesOfFintech/blob/main/Notes/assets/4-10.jpg"/>
-</p>
-
-> Most Recent Company Results (Jon Pertchik): Radest brought in Jon Pertchik to talk about going from small to big business. Pertchik was CEO of TravelCenters of America, which isn't named on the slide but is the company behind these charts; BP bought it in 2023. The vertical line is his start date, December 16, 2019. After it, EBITDA grew from about $94M in 2019 to $367M in 2022, and total liquidity went from about $102M to $582M. The stock price and market cap took off over the same period. The 2019 EBITDA bar is inflated by a one time $72M biodiesel tax credit catch up.
-
-<br>
-
-<p align="left">
-  <img src="https://github.com/thespcrewroy/BUSN3700-PrinciplesOfFintech/blob/main/Notes/assets/4-11.jpg"/>
-</p>
-
-> Recognition Creates Durability: the company's awards included Forbes America's Best Small Companies 2023, Newsweek Most Trustworthy Companies 2023, the Office Depot Greener Purchasing Award, Top Workplaces 2022, the Fortune 500 (#372 in 2023), and USA Today 10Best Readers' Choice Best Gas Station Brand 2022.
+> Why are Payments a big deal!: the same survey asked what payment delays caused in the past 12 months. The top answers were cash flow shortages (42%) and late payment fees (34%), followed by credit score damage (31%), paying employees late (27%), strained business relationships (24%), legal implications (20%), and increased customer dissatisfaction (18%). Only 28% no issues.
