@@ -144,7 +144,7 @@
 
 > Payment Comparison: the five payment types side by side.
 >
-> | | Check | ACH | Real Time Payments | Wire | Card |
+> | | Check | ACH | RTP | Wire | Card |
 > | --- | --- | --- | --- | --- | --- |
 > | Example | Product or service | Direct deposit for employees | Peer to peer (Venmo, Zelle) | "Big money" spending | Goods or services |
 > | Timeliness | 2 to 10 days | 1 to 10 days | Real time | Instant | 15 to 45 days |
