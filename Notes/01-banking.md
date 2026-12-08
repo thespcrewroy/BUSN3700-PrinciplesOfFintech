@@ -14,7 +14,7 @@
   <img src="https://github.com/thespcrewroy/BUSN3700-PrinciplesOfFintech/blob/main/Notes/assets/2-2.jpg"/>
 </p>
 
-> Trust (Investopedia): a fiduciary relationship where the trustor gives the trustee the right to hold title to property or assets for the benefit of a third party, the beneficiary. The picture shows one hand passing a house to another. This is the slide's answer to "What is the purpose of a bank?" People hand their money to a bank because they trust it to hold and use it on their behalf, which is why the next slide calls savings, payment and transaction processing, investing, and lending the four "trusted" core services of traditional banking.
+> Trust (Investopedia): a fiduciary relationship where the trustor gives the trustee the right to hold title to property or assets for the benefit of a third party, the beneficiary. The picture shows one hand passing a house to another. This is the slide's answer to "What is the purpose of a bank?" People hand their money to a bank because they trust it to hold and use it on their behalf, which is why the next slide calls savings, payment and transaction processing, investing, and lending the four "trusted" core services.
 
 <br>
 
@@ -54,7 +54,7 @@
   <img src="https://github.com/thespcrewroy/BUSN3700-PrinciplesOfFintech/blob/main/Notes/assets/2-7.jpg"/>
 </p>
 
-> Fintech Business Models vs Traditional Banking: fintechs are sorted into the three C's based on the role they play in relation to the incumbent financial services firms. Complementor (blue, puzzle pieces): only works alongside a financial services firm and can't be used by itself. Digital wallets like Apple Pay and PayPal are useless without the bank cards stored in them. Catalyst (orange, one person helping): helps financial services firms compete in fintech markets. Catalysts are TSPs (technology service providers), including pure play fintech vendors and traditional TSPs that sell fintech products to banks, like Fiserv. Competitor (green, two people fighting): vies for the same business as the banks. Competitors offer substitute services that can differ in attributes, usage, distribution, or back end operations, so they create a risk of permanent business loss for incumbents. Examples are the robo-advisor Wealthfront and the neo bank Chime.
+> Fintech Business Models vs Traditional Banking: fintechs are sorted into the three C's based on the role they play in relation to the incumbent financial services firms. Complementor (blue, puzzle pieces): only works alongside a financial services firm and can't be used by itself. Digital wallets like Apple Pay and PayPal are useless without the bank cards stored in them. Catalyst (orange, one person helping): helps financial services firms compete in fintech markets. Catalysts are TSPs (technology service providers), including pure play fintech vendors and traditional TSPs that sell fintech products to banks, like Fiserv. Competitor (green, two people fighting): vies for the same business as the banks. Competitors offer substitute services that can differ in attributes, usage, distribution, or back end operations, so they create a risk of permanent business loss for incumbents.
 
 <br>
 
