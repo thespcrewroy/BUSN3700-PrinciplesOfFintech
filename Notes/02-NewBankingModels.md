@@ -102,7 +102,7 @@
   <img src="https://github.com/thespcrewroy/BUSN3700-PrinciplesOfFintech/blob/main/Notes/assets/3-13.jpg"/>
 </p>
 
-> Marketplace Lenders (Foundation Capital): marketplace lenders split into seven categories: consumer, payday, purchase finance, education financing, real estate, merchant cash advance, and SMB credit. LendingClub appears in five of the seven rows, which shows how far it expanded. Other names to know are LendUp (payday), Affirm and GreenSky (purchase finance), SoFi and Upstart (education), LendingHome and LendInvest (real estate), C2FO (merchant cash advance), and OnDeck, Kabbage, and Funding Circle (SMB credit).
+> Mmarketplace lenders split into seven categories: consumer, payday, purchase finance, education financing, real estate, merchant cash advance, and SMB credit. LendingClub appears in five of the seven rows, which shows how far it expanded. Other names to know are LendUp (payday), Affirm and GreenSky (purchase finance), SoFi and Upstart (education), LendingHome and LendInvest (real estate), C2FO (merchant cash advance), and OnDeck, Kabbage, and Funding Circle (SMB credit).
 
 ## AI In Lending
 
