@@ -118,7 +118,7 @@
   <img src="https://github.com/thespcrewroy/BUSN3700-PrinciplesOfFintech/blob/main/Notes/assets/9-15.jpg"/>
 </p>
 
-> Eliza (BNY): the goal is to consolidate scattered AI projects into one platform and cut development time. Eliza runs on NVIDIA chips and cloud infrastructure, and lets employees build their own AI agents on BNY's proprietary data. Those agents act like consultants with niche expertise in payments, collateral, and compliance. The use case is next-best investment/product. The results: 14,000 employees use it, it reduces reliance on human consultants and could save billions, and it points to significant job automation in banking.
+> Eliza (BNY): the goal is to consolidate scattered AI projects into one platform and cut development time. Eliza runs on NVIDIA chips and cloud infrastructure, and lets employees build their own AI agents on BNY's proprietary data. Those agents act like consultants with niche expertise in payments, collateral, and compliance. The use case is next-best investment/product. The results: 14,000 employees use it, it reduces reliance on human consultants and could save billions, and it points to significant job automation.
 
 <br>
 
