@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>This course constitutes an operational and strategic examination of financial institutions, intermediaries, and innovative startups in payments, digital and mobile banking, alternative lending ("alt-finance"), wealth management, and insurance ("insur-tech"). This course also examines the practices, business and revenue models, regulatory issues, and competitive opportunities as well as the challenges and threats FinTech firms must address.</i>.<sub></b>
+  <b>This course constitutes an operational and strategic examination of financial institutions, intermediaries, and innovative startups in payments, digital and mobile banking, alternative lending ("alt-finance"), wealth management, and insurance ("insur-tech"). This course also examines the practices, business and revenue models, regulatory issues, and competitive opportunities as well as the challenges and threats.</i><sub></b>
 </p>
 
 <br />
