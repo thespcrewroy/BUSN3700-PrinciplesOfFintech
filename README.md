@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>BUSN 3700 is an operational and strategic examination of financial institutions, intermediaries, and innovative startups in payments, digital and mobile banking, alternative lending, wealth management, and insurance. The course also examines the business and revenue models, regulatory issues, and competitive opportunities and threats FinTech firms must address, paired with a team-based experiential project for a corporate sponsor. Based on <i>FinTech in a Flash, Third Edition, By Austin Rubini</i>.<sub></b>
+  <b>This course constitutes an operational and strategic examination of financial institutions, intermediaries, and innovative startups in payments, digital and mobile banking, alternative lending ("alt-finance"), wealth management, and insurance ("insur-tech"). This course also examines the practices, business and revenue models, regulatory issues, and competitive opportunities as well as the challenges and threats FinTech firms must address.</i>.<sub></b>
 </p>
 
 <br />
