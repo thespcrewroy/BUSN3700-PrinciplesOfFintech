@@ -100,9 +100,6 @@ Cutoffs are strictly enforced. Completing the year end evaluation adds one round
 [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#late-submission-policy)
 
 ## Late Submission Policy
-|     Category     |   Points After Penalty    |
-| ---------------  | ------------------------- |
-| `Any late work`  | `0`                       |
 
 Late work is not accepted. Exceptions are at the professor's discretion for extended illness (five days or more) or other extenuating circumstances beyond your control.
 
