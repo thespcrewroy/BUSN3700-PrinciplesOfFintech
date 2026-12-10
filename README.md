@@ -1,7 +1,7 @@
 <p align="center">
-<h1 align="center">Database Management (CSCI 4370)</h1>
+<h1 align="center">Principles of FinTech (BUSN 3700)</h1>
 <p align="center">
-<a href="https://github.com/thespcrewroy/CSCI-4370/graphs/framework"><img alt="Framework" src="https://img.shields.io/badge/Markdown-grey.svg" height="20"/></a>
+<a href="https://github.com/thespcrewroy/BUSN3700-PrinciplesOfFintech"><img alt="Framework" src="https://img.shields.io/badge/Markdown-grey.svg" height="20"/></a>
 <a href="http://creativecommons.org/licenses/by-nc-nd/4.0/"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-red.svg" height="20"/></a>
 
 <p align="center">
@@ -9,13 +9,13 @@
 </p>
 
 <p align="center">
-  <b>CSCI 4370 offers an introduction to database design and the utilization of database management systems in applications. The course also provides an introduction to inner workings of database management systems. Based on <i>Database System Concepts, Seventh Edition, By Avi Silberschatz, Henry F. Korth and S. Sudarshan (2019)</i>.<sub></b>
+  <b>BUSN 3700 is an operational and strategic examination of financial institutions, intermediaries, and innovative startups in payments, digital and mobile banking, alternative lending, wealth management, and insurance. The course also examines the business and revenue models, regulatory issues, and competitive opportunities and threats FinTech firms must address, paired with a team-based experiential project for a corporate sponsor. Based on <i>FinTech in a Flash, Third Edition, By Austin Rubini</i>.<sub></b>
 </p>
 
 <br />
 
 <p align="center">
-  <img src="https://github.com/thespcrewroy/CSCI-4370/blob/main/roadmap.png" alt="Demo" width="800" />
+  <img src="https://github.com/thespcrewroy/BUSN3700-PrinciplesOfFintech/blob/main/roadmap.png" alt="Demo" width="800" />
 </p>
 
 <details>
@@ -32,62 +32,54 @@
 - [Topics](#topics)
 - [Grading Weights](#grading-weights)
 - [Late Submission Policy](#late-submission-policy)
-- [ReGrade Policy](#regrade-policy)
 </details>
 
 [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#personnel)
 
 ## Personnel
-* Professor: Dr. Sami Menik, PhD <br>
-* TA: Triparna <br>
-* TA: Braveenan <br>
+Lecturer: Bob Trotter <br>
 
 [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#prerequisites)
 
 ## Prerequisites
-CSCI 2720 (Data Structures) or CSCI 2725 (Data Structures for Data Science)
+None
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#directory-structure)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#materials)
 
 ## Materials
-* Java 21.0.8 LTS 2025-07-15 (or latest version)
-* MySQL 8 database management system
-* Apache Maven 3.9.11 (or latest version)
-* Docker version 28.3.2, build 578ccf6 (or latest version)
-* Unix-Based Computer is preffered (macOS, linux, etc.)
+* <i>FinTech in a Flash</i>, 3rd Edition, by Austin Rubini
+* eLC (course schedule, content, and grades)
 
  [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#topics)
 
 ## Topics
-|  Chap  |               Topic                    |
-| -------| -------------------------------------- |
-| `ch01` | `Introduction`                         |
-| `ch02` | `Introduction to the Relational Model` |
-| `ch03` | `Intermediate SQL`                     |
-| `ch04` | `Introduction to the Relational Model` |
-| `ch06` | `Database Design Using The E-R Model`  |
-| `ch07` | `Relational Database Design`           |
-| `ch09` | `Application Development`              |
-| `ch10` | `Big Data`                             |
-| `ch11` | `Data Analysis`                        |
-| `ch12` | `Physical Storage Systems`             |
-| `ch13` | `Data Storage Structures`              |
-| `ch14` | `Indexing`                             |
-| `ch15` | `Query Processing`                     |
-| `ch16` | `Query Optimization`                   |
-| `ch17` | `Transactions`                         |
+|  Week  |                              Topic                               |
+|--------|------------------------------------------------------------------|
+| `wk01` | `Course Intro and the Experiential FinTech Project`              |
+| `wk02` | `History of Banking Services`                                    |
+| `wk03` | `New Banking Models in the Digital Era`                          |
+| `wk04` | `Lending in the Digital World`                                   |
+| `wk05` | `The World of Payments`                                          |
+| `wk06` | `The Transformation of the Commercial Bank`                      |
+| `wk07` | `Next Evolution of Digital Commerce`                             |
+| `wk08` | `FinTech in Wealth Management and Generative AI`                 |
+| `wk09` | `Midterm Exam (Chapters 1-7)`                                    |
+| `wk10` | `The Internet of Things (IoT) and the Metaverse`                 |
+| `wk11` | `Blockchain and Cryptocurrency`                                  |
+| `wk12` | `RegTech and InsurTech`                                          |
+| `wk13` | `Presentation Practice Sessions`                                 |
+| `wk14` | `Shark Tank Presentations`                                       |
+| `wk15` | `Cumulative Final Exam (Chapters 1-13)`                          |
 
 [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#grading)
 
 ## Grading Weights
-|      Tag        | Weight |
-| --------------- | ------ |
-| `Activities`    | `14%`  |
-| `Projects`      | `30%`  |
-| `Exam 1`        | `14%`  |
-| `Exam 2`        | `14%`  |
-| `Exam 3`        | `14%`  |
-| `Final Project` | `14%`  |
+|                    Tag                    | Weight |
+| ----------------------------------------- | ------ |
+| `FinTech Project and Presentation (Team)` | `35%`  |
+| `Midterm Exam`                            | `25%`  |
+| `Cumulative Final Exam`                   | `30%`  |
+| `Class Participation/Attendance`          | `10%`  |
 
 ## Letter Grade Breakdown
 | Letter |   Score    |
@@ -103,24 +95,16 @@ CSCI 2720 (Data Structures) or CSCI 2725 (Data Structures for Data Science)
 | `D`    | `[60, 70)` |
 | `F`    | `[0, 60)`  |
 
+Cutoffs are strictly enforced. Completing the year end evaluation adds one rounding point to your final score.
+
 [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#late-submission-policy)
 
 ## Late Submission Policy
 |     Category     |   Points After Penalty    |
 | ---------------  | ------------------------- |
-| `<= 24hrs`       | `pointsEarned - 10`       |
-| `24hrs to 48hrs` | `pointsEarned - 20`       |
-| `>= 48hrs`       | `0`                       |
+| `Any late work`  | `0`                       |
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#regrade-policy)
-
-## ReGrade Policy
-
-Please send an email using your official UGA email account including the instructor and all
-TA(s), if you think there is a mistake in a grade you received. Please use a descriptive subject
-that begins with `[4370][grading issue]` for undergraduates and `[6370][grading issue]` for
-graduates without quotes followed by the name of the assignment and include a brief but
-specific description about the grading issue in your email.
+Late work is not accepted. Exceptions are at the professor's discretion for extended illness (five days or more) or other extenuating circumstances beyond your control.
 
 [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#footer)
 
