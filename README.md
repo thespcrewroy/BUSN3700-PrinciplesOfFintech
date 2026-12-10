@@ -39,11 +39,6 @@
 ## Personnel
 Lecturer: Bob Trotter <br>
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/fire.png)](#prerequisites)
-
-## Prerequisites
-None
-
 [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/fire.png)](#materials)
 
 ## Materials
