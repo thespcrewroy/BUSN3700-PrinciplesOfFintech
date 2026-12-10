@@ -22,7 +22,7 @@
 <summary>📖 Table of Contents</summary>
 <br />
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#table-of-contents)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/fire.png)](#table-of-contents)
 
 ## Table of Contents
 
@@ -34,23 +34,23 @@
 - [Late Submission Policy](#late-submission-policy)
 </details>
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#personnel)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/fire.png)](#personnel)
 
 ## Personnel
 Lecturer: Bob Trotter <br>
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#prerequisites)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/fire.png)](#prerequisites)
 
 ## Prerequisites
 None
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#materials)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/fire.png)](#materials)
 
 ## Materials
 * <i>FinTech in a Flash</i>, 3rd Edition, by Austin Rubini
 * eLC (course schedule, content, and grades)
 
- [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#topics)
+ [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/fire.png)](#topics)
 
 ## Topics
 |  Week  |                              Topic                               |
@@ -71,7 +71,7 @@ None
 | `wk14` | `Shark Tank Presentations`                                       |
 | `wk15` | `Cumulative Final Exam (Chapters 1-13)`                          |
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#grading)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/fire.png)](#grading)
 
 ## Grading Weights
 |                    Tag                    | Weight |
@@ -97,13 +97,13 @@ None
 
 Cutoffs are strictly enforced. Completing the year end evaluation adds one rounding point to your final score.
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#late-submission-policy)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/fire.png)](#late-submission-policy)
 
 ## Late Submission Policy
 
 Late work is not accepted. Exceptions are at the professor's discretion for extended illness (five days or more) or other extenuating circumstances beyond your control.
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#footer)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/fire.png)](#footer)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-red.svg)](https://opensource.org/license/mit)
 
